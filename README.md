@@ -21,10 +21,10 @@ CSE student at BRAC University. I build full-stack web apps and machine-learning
 
 ## Tools
 
-**Languages:** Python, JavaScript, C, SQL, PHP
-**Web:** React, Vite, Tailwind CSS, FastAPI, Django, Flask
-**Data and ML:** scikit-learn, NumPy, Jupyter
-**Infra:** Docker, PostgreSQL, Git
+- **Languages:** Python, JavaScript, C, SQL, PHP
+- **Web:** React, Vite, Tailwind CSS, FastAPI, Django, Flask
+- **Data and ML:** scikit-learn, NumPy, Jupyter
+- **Infra:** Docker, PostgreSQL, Git
 
 ## Get in touch
 
