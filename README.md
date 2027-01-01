@@ -1,31 +1,42 @@
 # Hi, I'm Rafi
 
-CSE student at BRAC University. I build full-stack web apps and machine-learning projects, and I like turning a rough idea into something people can actually use.
+I'm a Computer Science student at BRAC University, Bangladesh. I build full-stack web apps and machine learning projects, from the database to the screen.
 
-## Featured projects
+![Screens from three projects: the ThesisFlow student dashboard, the Haat store home page and the Salvage landing page](assets/projects.png)
 
-| Project | What it is | Stack |
-|---|---|---|
-| [ThesisFlow](https://github.com/ironMan-blip/ThesisFlow) | Web platform that runs the undergraduate thesis process: proposals, deadlines, faculty review, coordinator tools | FastAPI, React, PostgreSQL, Docker |
-| [Salvage](https://github.com/ironMan-blip/Salvage) | Bangla app and SMS service that sells surplus food before it spoils. Hackathon prototype | HTML, JavaScript |
-| [Shohoj Sheba](https://github.com/ironMan-blip/sohoj_sheba) | Redesign of the BRTA government services site for the a2i UI Design Challenge | HTML, CSS, JavaScript |
-| [Snappy](https://github.com/ironMan-blip/Snappy) | Plain-English website speed test built on Google PageSpeed Insights | Python, Flask |
-| [RAG](https://github.com/ironMan-blip/RAG) | AI assistant on local models that answers from your own documents | Python, Ollama |
-| [Haat](https://github.com/ironMan-blip/Haat) | E-commerce MVP for Bangladesh, laid out like a village market | Django, React, PostgreSQL |
+## Selected projects
 
-## More work
+**[ThesisFlow](https://github.com/ironMan-blip/ThesisFlow)** · team project<br>
+Runs the undergraduate thesis process: groups, proposals, deadlines and faculty review.<br>
+<sub>FastAPI · React · PostgreSQL · Docker</sub>
 
-- **Machine learning:** [churn prediction](https://github.com/ironMan-blip/gci_final), [loan default risk](https://github.com/ironMan-blip/gci_competition), [heart disease models](https://github.com/ironMan-blip/AI-Model-Analysis-for-Heart-Deseases), [climate forecasting](https://github.com/ironMan-blip/protostar-climate-team-tatakae)
-- **Systems and databases:** [metadata journaling for a file system (C)](https://github.com/ironMan-blip/Journal), [Foundora (PHP, MySQL)](https://github.com/ironMan-blip/Foundora)
-- **Automation:** [ShortCircuit](https://github.com/ironMan-blip/ShortCircuit), an n8n multi-agent crew for YouTube Shorts
+**[Haat](https://github.com/ironMan-blip/Haat)** · solo<br>
+Online store for Bangladesh with cash on delivery, a seller dashboard and a server that lets AI apps shop.<br>
+<sub>Django REST Framework · React · PostgreSQL</sub>
 
-## Tools
+**[RAG assistant](https://github.com/ironMan-blip/RAG)** · solo<br>
+Chat assistant that answers from your own documents, using language models that run on your computer.<br>
+<sub>FastAPI · React · Ollama · pgvector</sub>
 
-- **Languages:** Python, JavaScript, C, SQL, PHP
-- **Web:** React, Vite, Tailwind CSS, FastAPI, Django, Flask
-- **Data and ML:** scikit-learn, NumPy, Jupyter
-- **Infra:** Docker, PostgreSQL, Git
+**[Climate forecast](https://github.com/ironMan-blip/protostar-climate-team-tatakae)** · solo<br>
+Yearly temperature, rain and heat forecasts for 210 U.S. cities, tested against 27 past start years.<br>
+<sub>Python · pandas · NumPy</sub>
 
-## Get in touch
+**[Salvage](https://github.com/ironMan-blip/Salvage)** · hackathon team lead · [live demo](https://ironman-blip.github.io/Salvage/)<br>
+Clickable prototype, in Bangla and English, for selling surplus food before it spoils.<br>
+<sub>JavaScript · Tailwind CSS</sub>
 
-Email is on my profile. Issues and pull requests on any repo are welcome.
+**[Snappy](https://github.com/ironMan-blip/Snappy)** · solo<br>
+Website speed test that explains the result in plain English and says what to fix first.<br>
+<sub>Python · Flask · Lighthouse</sub>
+
+## What I work with
+
+- **Languages:** Python, JavaScript, SQL, C, PHP
+- **Web:** FastAPI, Django, Flask, React, Tailwind CSS
+- **Data and ML:** pandas, scikit-learn, LightGBM, CatBoost
+- **Tools:** PostgreSQL, Docker, Git, GitHub Actions
+
+## Contact
+
+My email is on this profile; GitHub shows it once you are signed in. You can also open an issue on any project.
